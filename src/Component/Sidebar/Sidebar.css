@@ -1,0 +1,54 @@
+.sidebar{
+    background: #fff;
+    width: 15%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    padding-left: 2%;
+    padding-top: 80px;
+    overflow-y: auto;
+}
+
+.side-link {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+.side-link.active img{
+    padding-bottom: 2px;
+    border-bottom: 2px solid red;
+}
+
+.side-link img {
+    width: 20px;
+    margin-right: 20px;
+}
+
+.sidebar hr {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    width: 85%;
+}
+
+.subscribed-list h3 {
+    font-size: 13px;
+    margin: 20px 0;
+    color: #5a5a5a;
+}
+
+.subscribed-list .side-link img {
+    width: 25px;
+    border-radius: 50%;
+}
+.small-sidebar {
+    width: 5%;
+
+}
+.small-sidebar p{
+    display: none;
+}
+.small-sidebar h3{
+    display: none;
+}

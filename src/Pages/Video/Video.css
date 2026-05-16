@@ -1,0 +1,67 @@
+.play-container {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px 24px;
+    max-width: 1920px;
+    margin: 0 auto;
+    background: #f9f9f9;
+    min-height: 100vh;
+}
+
+.play-video {
+    flex: 1 1 0%;
+    min-width: 0;
+}
+
+.recommended {
+    flex: 0 0 402px;
+    box-sizing: border-box;
+    position: sticky;
+    top: 70px;
+    align-self: start;
+    max-height: calc(100vh - 90px);
+    overflow-y: auto;
+    padding-right: 12px;
+    scroll-behavior: smooth;
+}
+
+.recommended::-webkit-scrollbar { 
+    width: 10px;
+}
+.recommended::-webkit-scrollbar-track { 
+    background: transparent;
+}
+.recommended::-webkit-scrollbar-thumb { 
+    background: rgba(0, 0, 0, 0.15);
+    border-radius: 5px;
+    transition: background 200ms ease;
+}
+.recommended::-webkit-scrollbar-thumb:hover { 
+    background: rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 900px) {
+    .play-container {
+        flex-direction: column;
+        padding: 16px 12px;
+        gap: 16px;
+    }
+    .recommended {
+        flex: 0 0 auto;
+        position: static;
+        max-height: none;
+        overflow: visible;
+        width: 100%;
+        padding-right: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .play-container {
+        padding: 12px;
+        gap: 12px;
+    }
+}
